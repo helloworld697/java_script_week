@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="continer">
+        <header>
+            <h1>Temperature Converter</h1>
+            <p>Convert Celsius to Fahrenheit and Kelvin</p>
+        </header>
+    <main>
+        <div class="input-section">
+            <label for="celciusInput">Enter Temperature in Celcius</label>
+            <input type="number" id="celciusInput">
+            <button id="convertBtn">Convert Temperature</button>
+        </div>
+        <div class="result-sections" id="resultssection">
+            <div class="result-card">
+                <h3>Fahrenheit</h3>
+                <div class="Temperature-value" id="Fahrenheitresult">-</div>
+                <div class="unit">F</div>
+            </div>
+            <div class="result-card">
+                <h3>Kelvin</h3>
+                <div class="Temperature-value" id="kelvinResult">-</div>   
+                <div class="unit">K</div>         
+            </div>
+        <div class="formula-section">
+            <h3>Conversion Formulas</h3>
+            <p>Fahrenheit: F = (C*9/5)+32</p>
+            <p>Kelvin: C + 273.15</p>
+        </div>
+    </main>
+    </div>
+    <script src="converter.js"></script>
+</body>
+</html>

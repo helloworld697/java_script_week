@@ -1,0 +1,19 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #fff8dc;
+    color: #444;
+    margin: 40px;
+}
+
+h1 {
+    color: #6a5acd;
+    text-align: center;
+}
+
+#triangleResult {
+    margin-top: 30px;
+    font-size: 1.4em;
+    font-weight: 600;
+    text-align: center;
+    color: #483d8b;
+}
